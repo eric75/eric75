@@ -13,7 +13,7 @@
 - 公开的研究说明：[ai310-football/research](https://github.com/ai310-football/research)
 
 ### 📈 黄金 · 纳指观察
-**[gold-nas100.com](https://gold-nas100.com)**
+**[gold-nas100.com](https://gold-nas100.com)** · [GitHub: gold-nas100](https://github.com/gold-nas100)
 
 每周一份 CFTC COT 持仓周报，覆盖黄金和纳斯达克 100 期货，给出 10 年窗口的分位排名；另有重点公司的财报整理。只描述持仓结构，不判断方向。
 - 计划推出会员服务：网站内容和分析后台将向付费会员开放
